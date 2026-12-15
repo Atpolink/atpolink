@@ -1,39 +1,34 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Thitiphat Acharakun
-===========================================================================================================================================
+<div align="center">
 
-Student
--------
+<!-- PIXEL / RETRO BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:090d16&height=180&section=header&text=ATPOLINK&fontSize=54&fontColor=38bdf8&fontAlignY=38&desc=PIXEL%20SYSTEMS%20//%20INFRA%20//%20DEV%20//%20RESEARCH&descAlignY=62&descAlign=50&descSize=14" width="100%" alt="Atpolink Banner" />
 
-I've been learning React.js for 3 months
+<!-- TYPING SUBTITLE -->
+<a href="https://github.com/Atpolink">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=14&duration=3200&pause=1000&color=38BDF8&background=090D16&center=true&vCenter=true&repeat=true&width=720&height=42&lines=PLAYER+01%3A+ATPOLINK;SYSTEMS+%26+INFRASTRUCTURE+ENGINEER;FLUTTER+%7C+LINUX+%7C+AI+%26+SECURITY" alt="Typing SVG" />
+</a>
 
-* 🌍  I'm based in Bangkok, Thailand
+<br/>
 
-### Skills
+<!-- PIXEL / RETRO BADGES -->
+<img src="https://img.shields.io/badge/MODE-PIXEL_RETRO-090d16?style=for-the-badge&labelColor=1e1b4b&color=38bdf8" alt="Mode Badge" />
+<img src="https://img.shields.io/badge/HOST-GITHUB.COM%2FATPOLINK-090d16?style=for-the-badge&labelColor=1e1b4b&color=a855f7" alt="GitHub Badge" />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-090d16?style=for-the-badge&labelColor=1e1b4b&color=22c55e" alt="Status Badge" />
 
+</div>
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored.svg" width="36" height="36" alt="MacOS" /></a><a href="https://www.raspberrypi.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/raspberrypi-colored.svg" width="36" height="36" alt="Raspberry Pi" /></a><a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" width="36" height="36" alt="Arduino" /></a>
-</p>
+<br/>
 
-
-### Socials
-
-<p align="left"> <a href="https://www.github.com/Atpolink" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a></p>
-
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/Atpolink"><img src="https://github-readme-stats.vercel.app/api?username=Atpolink&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Atpolink's GitHub stats" /></a>
-
-<a href="http://www.github.com/Atpolink"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=Atpolink&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
-
-<a href="https://github.com/Atpolink" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atpolink&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
-
-### Support Me
-
-<ul style="list-style-type: none; margin: 0;">
-
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/Fild_T"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
-
-</ul>
+```text
++-----------------------------------------------------------------------+
+|  [ATPOLINK@GITHUB ~]$ cat /etc/motd                                  |
+|                                                                       |
+|   ██████╗ ██╗██╗  ██╗███████╗██╗     ██████╗ ██╗     ██╗███╗   ██╗██╗  |
+|   ██╔══██╗██║╚██╗██╔╝██╔════╝██║     ██╔══██╗██║     ██║████╗  ██║██║  |
+|   ██████╔╝██║ ╚███╔╝ █████╗  ██║     ██║  ██║██║     ██║██╔██╗ ██║██║  |
+|   ██╔═══╝ ██║ ██╔██╗ ██╔══╝  ██║     ██║  ██║██║     ██║██║╚██╗██║██║  |
+|   ██║     ██║██╔╝ ██╗███████╗███████╗██████╔╝███████╗██║██║ ╚████║██║  |
+|   ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝╚═════╝ ╚══════╝╚═╝╚═╝  ╚═══╝╚═╝  |
+|                                                                       |
+|  > BUILD THINGS THAT LAST. AUTOMATE THE REPETITIVE. EXPLORE THE EDGE. |
++-----------------------------------------------------------------------+
